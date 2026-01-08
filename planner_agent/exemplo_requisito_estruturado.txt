@@ -1,0 +1,6 @@
+“Criar tela de listagem e edição de Nota Fiscal.
+Entidade: Nota Fiscal (escopo fiscal, código nota_fiscal).
+PK: id (uuid).
+Colunas: numero (string), data_emissao (date), valor_total (currency), status (domain).
+Relacionamento: cliente (ref dados_mestre/cliente).
+Filtros: numero, data_emissao, status, cliente.”

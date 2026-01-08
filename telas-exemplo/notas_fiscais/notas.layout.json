@@ -1,0 +1,144 @@
+{
+  "escopo": "fiscal",
+  "codigo": "list-notas-fiscais",
+  "descricao": "Layout de listagem de notas fiscais para o escopo fiscal",
+  "tenant": 0,
+  "grupo_empresarial": "00000000-0000-0000-0000-000000000000",
+  "grupo_acesso": "00000000-0000-0000-0000-000000000000",
+  "created_by": "versionamento@nasajon.com.br",
+  "updated_by": "versionamento@nasajon.com.br",
+  "resumo_prompt_origem": "Crie uma tela para o escopo 'fiscal' com o código 'list-notas-fiscais' e descrição 'Layout de listagem de notas fiscais'. A tela deve exibir uma lista de notas fiscais eletrônicas (NF-e) com colunas relevantes e filtros para tipo de operação e situação, usando a entidade fiscal/NotaFiscal.",
+  "json_schema": {
+    "id": "fiscal_list-notas-fiscais",
+    "type": "div",
+    "transaction": {
+      "name": "list-notas-fiscais",
+      "entities": [
+        {
+          "name": "notas",
+          "schema": "fiscal/NotaFiscal",
+          "load": true,
+          "loadingMessage": "Carregando notas fiscais",
+          "cardinality": "many"
+        }
+      ]
+    },
+    "children": [
+      {
+        "type": "div",
+        "children": [
+          {
+            "type": "GenericGrid",
+            "props": {
+              "dataRef": "notas",
+              "style": {
+                "maxHeight": "300px"
+              },
+              "resizable": true
+            },
+            "children": [
+              {
+                "type": "GridColumn",
+                "props": {
+                  "field": "serie",
+                  "title": "Série",
+                  "width": "70px"
+                }
+              },
+              {
+                "type": "GridColumn",
+                "props": {
+                  "field": "numero",
+                  "title": "Número",
+                  "width": "90px"
+                }
+              },
+              {
+                "type": "GridColumn",
+                "props": {
+                  "field": "chave_acesso",
+                  "title": "Chave de acesso",
+                  "width": "220px"
+                }
+              },
+              {
+                "type": "GridColumn",
+                "props": {
+                  "field": "data_emissao",
+                  "title": "Emissão",
+                  "width": "110px"
+                }
+              },
+              {
+                "type": "GridColumn",
+                "props": {
+                  "field": "data_saida_entrada",
+                  "title": "Saída/Entrada",
+                  "width": "120px"
+                }
+              },
+              {
+                "type": "GridColumn",
+                "props": {
+                  "field": "tipo_operacao",
+                  "title": "Tipo",
+                  "cell": "ChipCell",
+                  "width": "90px"
+                }
+              },
+              {
+                "type": "GridColumn",
+                "props": {
+                  "field": "situacao",
+                  "title": "Situação",
+                  "cell": "ChipCell",
+                  "width": "110px"
+                }
+              },
+              {
+                "type": "GridColumn",
+                "props": {
+                  "field": "id_emitente",
+                  "title": "Emitente (ID)",
+                  "width": "170px"
+                }
+              },
+              {
+                "type": "GridColumn",
+                "props": {
+                  "field": "id_destinatario",
+                  "title": "Destinatário (ID)",
+                  "width": "170px"
+                }
+              },
+              {
+                "type": "GridColumn",
+                "props": {
+                  "field": "valor_total",
+                  "title": "Valor total",
+                  "width": "120px"
+                }
+              },
+              {
+                "type": "GridColumn",
+                "props": {
+                  "field": "valor_frete",
+                  "title": "Frete",
+                  "width": "100px"
+                }
+              },
+              {
+                "type": "GridColumn",
+                "props": {
+                  "field": "valor_desconto",
+                  "title": "Desconto",
+                  "width": "110px"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

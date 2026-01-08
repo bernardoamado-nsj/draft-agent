@@ -1,0 +1,191 @@
+{
+    "notas": [
+        {
+            "id": "7b2c2e5a-3e1b-4b2a-9d4c-9b8b2d0d7c01",
+            "numero": "000123",
+            "serie": "1",
+            "data_criacao": "2025-12-10",
+            "chave_acesso": "35251212345678000190550010000001231000001234",
+            "data_emissao": "2025-12-10",
+            "tipo_operacao": "saida",
+            "situacao": "emitida",
+            "id_emitente": "3f8c5a1b-4f0a-4b12-9c1e-0a6b7b2c1a11",
+            "id_destinatario": "a2f6b1d4-0c3a-4c79-9a22-8b2d4f3c9910",
+            "natureza_operacao": "Venda de mercadoria",
+            "data_saida_entrada": "2025-12-10",
+            "valor": "2450.00",
+            "valor_frete": "120.00",
+            "valor_seguro": "0.00",
+            "valor_desconto": "50.00",
+            "valor_impostos": "410.35",
+            "valor_total": "2520.35",
+            "observacoes": "Entrega prevista para 15/12.",
+            "itens": [
+                {
+                    "id": "d3a09a6d-0b9b-4ad3-8d53-3e0d6c8f0e21",
+                    "codigo_produto": "PRD-001",
+                    "descricao": "Produto A",
+                    "quantidade": 10,
+                    "valor_unitario": "150.00",
+                    "valor_desconto": "20.00",
+                    "valor_total": "1480.00"
+                },
+                {
+                    "id": "a6d1d2c9-6f4e-4f5b-a6e1-1a0b1c2d3e44",
+                    "codigo_produto": "PRD-002",
+                    "descricao": "Produto B",
+                    "quantidade": 5,
+                    "valor_unitario": "200.00",
+                    "valor_desconto": "30.00",
+                    "valor_total": "970.00"
+                }
+            ]
+        },
+        {
+            "id": "5c9d1d8f-4f7d-4b88-8a3e-93f6f1a0c201",
+            "numero": "000124",
+            "serie": "1",
+            "data_criacao": "2025-12-12",
+            "chave_acesso": "35251212345678000190550010000001241000001234",
+            "data_emissao": "2025-12-12",
+            "tipo_operacao": "entrada",
+            "situacao": "aberta",
+            "id_emitente": "3f8c5a1b-4f0a-4b12-9c1e-0a6b7b2c1a11",
+            "id_destinatario": "c4e5f6a7-8b9c-4d10-9e11-121314151617",
+            "natureza_operacao": "Compra de insumos",
+            "data_saida_entrada": "2025-12-12",
+            "valor": "980.00",
+            "valor_frete": "0.00",
+            "valor_seguro": "0.00",
+            "valor_desconto": "0.00",
+            "valor_impostos": "152.30",
+            "valor_total": "1132.30",
+            "observacoes": "Aguardando confirmação do fornecedor.",
+            "itens": [
+                {
+                    "id": "b7e2c1d9-2a4b-4d8c-9f5e-1a2b3c4d5e61",
+                    "codigo_produto": "INS-010",
+                    "descricao": "Insumo X",
+                    "quantidade": 20,
+                    "valor_unitario": "35.00",
+                    "valor_desconto": "0.00",
+                    "valor_total": "700.00"
+                },
+                {
+                    "id": "0d9e8c7b-6a5f-4c3d-9b2a-1e0f9d8c7b61",
+                    "codigo_produto": "INS-020",
+                    "descricao": "Insumo Y",
+                    "quantidade": 8,
+                    "valor_unitario": "35.00",
+                    "valor_desconto": "0.00",
+                    "valor_total": "280.00"
+                }
+            ]
+        },
+        {
+            "id": "2f0d9b8a-7c6d-4e5f-9a1b-8c7d6e5f4a31",
+            "numero": "000125",
+            "serie": "2",
+            "data_criacao": "2025-12-15",
+            "chave_acesso": "35251212345678000190550020000001251000001234",
+            "data_emissao": "2025-12-15",
+            "tipo_operacao": "saida",
+            "situacao": "cancelada",
+            "id_emitente": "3f8c5a1b-4f0a-4b12-9c1e-0a6b7b2c1a11",
+            "id_destinatario": "e9a1b2c3-d4e5-4f60-9a71-b2c3d4e5f601",
+            "natureza_operacao": "Venda de mercadoria",
+            "data_saida_entrada": "2025-12-15",
+            "valor": "450.00",
+            "valor_frete": "30.00",
+            "valor_seguro": "0.00",
+            "valor_desconto": "0.00",
+            "valor_impostos": "75.40",
+            "valor_total": "555.40",
+            "observacoes": "Cancelada por duplicidade de emissão.",
+            "itens": [
+                {
+                    "id": "9a8b7c6d-5e4f-4a3b-9c2d-1e0f9a8b7c61",
+                    "codigo_produto": "PRD-003",
+                    "descricao": "Produto C",
+                    "quantidade": 3,
+                    "valor_unitario": "150.00",
+                    "valor_desconto": "0.00",
+                    "valor_total": "450.00"
+                }
+            ]
+        },
+        {
+            "id": "8d7c6b5a-4e3f-4a2b-9c1d-0e9f8a7b6c51",
+            "numero": "000126",
+            "serie": "2",
+            "data_criacao": "2025-12-18",
+            "chave_acesso": "35251212345678000190550020000001261000001234",
+            "data_emissao": "2025-12-18",
+            "tipo_operacao": "saida",
+            "situacao": "emitida",
+            "id_emitente": "6b7a8c9d-0e1f-4a2b-9c3d-4e5f6a7b8c9d",
+            "id_destinatario": "f1e2d3c4-b5a6-4789-9c0d-1e2f3a4b5c6d",
+            "natureza_operacao": "Venda de mercadoria",
+            "data_saida_entrada": "2025-12-18",
+            "valor": "3200.00",
+            "valor_frete": "150.00",
+            "valor_seguro": "25.00",
+            "valor_desconto": "100.00",
+            "valor_impostos": "530.00",
+            "valor_total": "3805.00",
+            "observacoes": "Entrega via transportadora.",
+            "itens": [
+                {
+                    "id": "1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d",
+                    "codigo_produto": "PRD-010",
+                    "descricao": "Produto Premium",
+                    "quantidade": 2,
+                    "valor_unitario": "1600.00",
+                    "valor_desconto": "100.00",
+                    "valor_total": "3100.00"
+                },
+                {
+                    "id": "6d5c4b3a-2f1e-4d3c-9b8a-7c6d5e4f3a21",
+                    "codigo_produto": "SRV-100",
+                    "descricao": "Serviço de instalação",
+                    "quantidade": 1,
+                    "valor_unitario": "100.00",
+                    "valor_desconto": "0.00",
+                    "valor_total": "100.00"
+                }
+            ]
+        },
+        {
+            "id": "1c2d3e4f-5a6b-4c7d-8e9f-0a1b2c3d4e51",
+            "numero": "000127",
+            "serie": "3",
+            "data_criacao": "2025-12-20",
+            "chave_acesso": "35251212345678000190550030000001271000001234",
+            "data_emissao": "2025-12-20",
+            "tipo_operacao": "entrada",
+            "situacao": "inutilizada",
+            "id_emitente": "6b7a8c9d-0e1f-4a2b-9c3d-4e5f6a7b8c9d",
+            "id_destinatario": "0f1e2d3c-4b5a-4c6d-8e9f-1a2b3c4d5e6f",
+            "natureza_operacao": "Compra de ativo imobilizado",
+            "data_saida_entrada": "2025-12-20",
+            "valor": "15000.00",
+            "valor_frete": "0.00",
+            "valor_seguro": "0.00",
+            "valor_desconto": "0.00",
+            "valor_impostos": "2400.00",
+            "valor_total": "17400.00",
+            "observacoes": "Numeração inutilizada por erro de sequência.",
+            "itens": [
+                {
+                    "id": "7e6f5a4b-3c2d-4e1f-8a9b-0c1d2e3f4a5b",
+                    "codigo_produto": "ATV-001",
+                    "descricao": "Equipamento Industrial",
+                    "quantidade": 1,
+                    "valor_unitario": "15000.00",
+                    "valor_desconto": "0.00",
+                    "valor_total": "15000.00"
+                }
+            ]
+        }
+    ]
+}
